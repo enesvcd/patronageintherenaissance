@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patronage in the Renaissance — Muhammet Enes Şahin</title>
+  <meta name="description" content="Rönesans sanatını var eden 50 usta sanatçı ve 121 hami arasındaki 193 tarihsel himaye ilişkisinin etkileşimli ağ haritası — Muhammet Enes Şahin." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Patronage in the Renaissance — Muhammet Enes Şahin" />
+  <meta property="og:description" content="A network topology of 193 historical patronage ties connecting 50 master artists and 121 patrons across Renaissance Italy (1400–1600)." />
+  <meta property="og:image" content="patronage-map.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23274690'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%23f5b43c' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3Ccircle cx='32' cy='32' r='10' fill='%23f5b43c'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Source+Sans+3:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
+</head>
+<body id="top">
+
+  <!-- ==================== EDITORIAL GALLERY BAR (Data-to-Art / Smoked Glass) ==================== -->
+  <header class="gallery-nav">
+    <div class="gallery-nav-inner">
+      <div class="gallery-brand-wrap">
+        <a href="#top" class="gallery-brand">Patronage in the Renaissance</a>
+        <span class="gallery-era-pill">1400–1600</span>
+      </div>
+
+      <button type="button" class="nav-spotlight-trigger" id="nav-spotlight-btn" data-i18n-aria="dockSearchTitle" aria-label="Ara (⌘K)">
+        <svg class="nav-search-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"/>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        <span class="nav-search-prompt" data-i18n="navSearchPrompt">Figür veya ilişki ara...</span>
+        <kbd class="nav-kbd">⌘K</kbd>
+      </button>
+
+      <div class="gallery-nav-links">
+        <a href="#artwork-stage" class="nav-link" data-i18n="navExplore">Eser</a>
+        <a href="#how-to-read" class="nav-link" data-i18n="navHowToRead">Nasıl Okunur?</a>
+        <a href="#analytics-section" class="nav-link" data-i18n="navCloseUps">Sıralama</a>
+        <a href="#colophon" class="nav-link" data-i18n="navSources">Künye</a>
+        <span class="nav-divider"></span>
+        <a href="patronage.pdf" target="_blank" rel="noopener noreferrer" class="nav-action-pill nav-pdf-btn" data-i18n-title="pdfTooltip" title="Orijinal Vektör PDF İndir" data-i18n="btnOriginalPdf">PDF</a>
+        <button type="button" class="nav-action-pill" id="btn-open-customizer" data-i18n-title="btnCustomizeTitle" title="Tasarım Düzenleyici">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="4" y1="21" x2="4" y2="14"/>
+            <line x1="4" y1="10" x2="4" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="12"/>
+            <line x1="12" y1="8" x2="12" y2="3"/>
+            <line x1="20" y1="21" x2="20" y2="16"/>
+            <line x1="20" y1="12" x2="20" y2="3"/>
+            <line x1="1" y1="14" x2="7" y2="14"/>
+            <line x1="9" y1="8" x2="15" y2="8"/>
+            <line x1="17" y1="16" x2="23" y2="16"/>
+          </svg>
+          <span data-i18n="btnCustomize">Düzenle</span>
+        </button>
+        <div class="nav-lang-segmented" role="group" data-i18n-aria="langAria" aria-label="Dil seçimi">
+          <button type="button" class="lang-btn active" data-lang="tr">TR</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 1. EXHIBITION TITLE PLAQUE ==================== -->
+  <section class="exhibition-intro" id="hero">
+    <div class="plaque-container">
+      <p class="artist-byline hero-eyebrow" data-i18n="heroEyebrow">MUHAMMET ENES ŞAHİN</p>
+      <h1 class="artwork-title hero-display-title"><em>Patronage in the Renaissance</em></h1>
+      <p class="artwork-statement hero-subtitle" data-i18n="heroSubtitle">
+        Rönesans sanatını var eden 50 usta sanatçı ve 121 hami arasındaki 193 tarihsel himaye ilişkisinin ağ haritası. Eserin üzerine yaklaşarak veya portrelere dokunarak bağlantıları keşfedin.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== 2. FRAMED INTERACTIVE ARTWORK ==================== -->
+  <section class="artwork-stage-section" id="artwork-stage">
+    <div class="studio-workspace sidebar-hidden" id="studio-workspace">
+      
+      <!-- SLIDE-OVER INDEX DRAWER (Hidden by default so only the artwork is visible) -->
+      <aside class="studio-sidebar" id="studio-sidebar" data-i18n-aria="filterCategoryLabel" aria-label="İndeks">
+        <div class="sidebar-top-head">
+          <span class="filter-group-label" data-i18n="filterCategoryLabel">İndeks</span>
+          <span class="filter-count-badge" id="directory-count-badge">171</span>
+        </div>
+        <div class="sidebar-search-box">
+          <input
+            type="text"
+            id="studio-search-input"
+            class="studio-search-input"
+            placeholder="İsim veya şehir ara..."
+            data-i18n-placeholder="searchPlaceholder"
+          />
+          <button type="button" class="search-clear-btn" id="studio-search-clear" hidden>✕</button>
+        </div>
+        <div class="sidebar-filter-group">
+          <div class="category-filter-pills" id="studio-category-pills"></div>
+        </div>
+        <div class="sidebar-controls-row">
+          <select id="studio-sort-select" class="studio-sort-select">
+            <option value="connections-desc" data-i18n="sortMostConnected">En Çok Bağlantı</option>
+            <option value="name-asc" data-i18n="sortAlpha">Alfabetik (A → Z)</option>
+            <option value="artists-first" data-i18n="sortArtistsFirst">Önce Sanatçılar</option>
+            <option value="patrons-first" data-i18n="sortPatronsFirst">Önce Hamiler</option>
+          </select>
+        </div>
+        <div class="studio-directory-list" id="studio-directory-list"></div>
+      </aside>
+
+      <!-- THE ARTWORK FRAME -->
+      <div class="studio-canvas-area">
+        <div class="map-viewport studio-viewport" id="studio-viewport">
+          <div class="map-world" id="studio-world">
+            <img
+              src="patronage-map.jpg?v=hires_132_complete"
+              alt="Patronage in the Renaissance — Muhammet Enes Şahin"
+              class="map-base-img"
+              id="studio-base-img"
+              draggable="false"
+            />
+            <canvas id="studio-pdf-canvas" class="map-pdf-canvas" hidden></canvas>
+            <svg class="map-overlay-svg" id="studio-overlay-svg" viewBox="0 0 1984.252 1417.323"></svg>
+            <div class="map-hotspots-layer" id="studio-hotspots-layer"></div>
+          </div>
+
+          <!-- UNIFIED ARCHITECTURAL FLOATING DOCK (Bottom-Center) -->
+          <div class="canvas-dock" role="toolbar" data-i18n-aria="mapControlsAria" aria-label="Harita Kontrolleri">
+            <button type="button" class="dock-search-trigger" id="btn-open-spotlight" data-i18n-title="dockSearchTitle" title="Sanatçı ve Hami İndeksinde Ara (Kısayol: ⌘K veya /)">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <span class="dock-search-text" data-i18n="dockSearchPrompt">Sanatçı veya hami keşfet...</span>
+              <kbd class="dock-kbd">⌘K</kbd>
+            </button>
+
+            <span class="dock-sep"></span>
+
+            <div class="dock-zoom-group">
+              <button type="button" class="dock-icon-btn" id="btn-zoom-out" data-i18n-title="zoomOutTitle" title="Uzaklaştır (−)">−</button>
+              <span class="zoom-readout" id="studio-zoom-readout">100%</span>
+              <button type="button" class="dock-icon-btn" id="btn-zoom-in" data-i18n-title="zoomInTitle" title="Yakınlaştır (+)">+</button>
+            </div>
+
+            <span class="dock-sep"></span>
+
+            <button type="button" class="dock-action-btn" id="btn-zoom-reset" data-i18n-title="btnResetTitle" title="Haritayı ve Seçimleri İlk Haline Döndür (Kısayol: R veya Esc)">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+                <path d="M3 3v5h5"></path>
+              </svg>
+              <span data-i18n="btnFitScreen">İlk Haline Dön</span>
+              <kbd class="dock-kbd">R</kbd>
+            </button>
+
+            <button type="button" class="dock-action-btn" id="btn-fullscreen-studio" data-i18n-title="btnFullscreen" title="Tam Ekran Modu">
+              <span data-i18n="btnFullscreen">Tam Ekran</span>
+            </button>
+
+            <input type="checkbox" id="toggle-hotspots" hidden />
+            <input type="checkbox" id="toggle-vector-pdf" hidden />
+          </div>
+
+          <div class="map-hover-tooltip" id="map-hover-tooltip" hidden></div>
+          <div class="pdf-render-status" id="pdf-render-status" hidden>
+            <span class="status-dot"></span>
+            <span id="pdf-render-status-text"></span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <p class="artwork-caption" data-i18n="artworkCaption">
+      Herhangi bir sanatçı veya hami portresine tıklayarak himaye ağını aktifleştirebilir, fare tekerleği ile kayıpsız yakınlaşabilirsiniz.
+    </p>
+  </section>
+
+  <!-- ==================== 3. THE PROJECT & HOW TO READ IT (Data-to-Art Editorial Layout) ==================== -->
+  <section class="editorial-section" id="how-to-read">
+    <div class="editorial-container">
+      
+      <div class="editorial-two-col">
+        <div class="ed-col-left">
+          <span class="ed-label" data-i18n="projectLabel">PROJE HAKKINDA</span>
+          <h2 class="ed-heading" data-i18n="projectHeading">Görünmez İktidar ve Sanat Ağı</h2>
+        </div>
+        <div class="ed-col-right">
+          <p class="ed-paragraph" data-i18n="projectP1">
+            Rönesans yalnızca bireysel dehaların mucizesi değil; banker hanedanların, tüccar loncalarının, kadın hükümdarların, papaların ve cumhuriyet senatolarının oluşturduğu çok katmanlı bir patronaj ekosistemiydi.
+          </p>
+          <p class="ed-paragraph" data-i18n="projectP2">
+            Bu çalışma, 13. yüzyıl sonundan (Giotto ve Pisano) 17. yüzyıl Barok Roma’sına (Caravaggio ve Bernini) uzanan <strong>50 sanatçı</strong> ile onları finanse eden <strong>121 hami</strong> arasındaki <strong>193 belgelenmiş bağı</strong> tek bir görsel topolojide birleştirir.
+          </p>
+        </div>
+      </div>
+
+      <hr class="editorial-divider" />
+
+      <!-- HOW TO READ: 6 + 1 TAXONOMY SYMBOLS -->
+      <div class="how-to-read-block">
+        <div class="ed-col-left">
+          <span class="ed-label" data-i18n="howToReadLabel">GÖRSEL KODLAMA</span>
+          <h2 class="ed-heading" data-i18n="howToReadHeading">Eser Nasıl Okunur?</h2>
+          <p class="ed-subnote" data-i18n="howToReadSub">
+            Dairelerin büyüklüğü, bir sanatçının kaç farklı hami tarafından desteklendiğini (veya bir haminin kaç sanatçıyı himaye ettiğini) gösterir. Bir kategoriye tıklayarak haritada filtreleyebilirsiniz.
+          </p>
+        </div>
+
+        <div class="taxonomy-breakdown-grid" id="taxonomy-breakdown-grid"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 4. MINIMAL TWO-COLUMN TOP LISTS ==================== -->
+  <section class="editorial-section" id="close-ups">
+    <div class="editorial-container">
+      <div class="rankings-grid" id="analytics-section" style="padding-top: 0; border-top: none;">
+        <div class="ranking-panel">
+          <div class="ranking-panel-header">
+            <h3 class="ranking-title" data-i18n="rankArtistsTitle">En Çok Desteklenen Sanatçılar</h3>
+            <span class="ranking-subtitle" data-i18n="rankArtistsSub">Doğrudan hami sayısına göre (İlk 10)</span>
+          </div>
+          <div class="ranking-bars-list" id="chart-top-artists"></div>
+        </div>
+
+        <div class="ranking-panel">
+          <div class="ranking-panel-header">
+            <h3 class="ranking-title" data-i18n="rankPatronsTitle">En Çok Sanatçıyı Destekleyen Hamiler</h3>
+            <span class="ranking-subtitle" data-i18n="rankPatronsSub">Desteklenen usta sanatçı sayısına göre (İlk 10)</span>
+          </div>
+          <div class="ranking-bars-list" id="chart-top-patrons"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SPOTLIGHT COMMAND PALETTE MODAL (⌘K) ==================== -->
+  <div class="spotlight-backdrop" id="spotlight-backdrop" hidden>
+    <div class="spotlight-modal" role="dialog" aria-modal="true" data-i18n-aria="spotlightTitle" aria-label="Sanatçı ve Hami Keşif İndeksi">
+      <div class="spotlight-search-bar">
+        <svg class="spotlight-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input
+          type="text"
+          id="spotlight-input"
+          class="spotlight-input"
+          placeholder="Sanatçı, hami veya şehir yazın (örn: Caravaggio, Lorenzo de' Medici, Mehmed II)..."
+          data-i18n-placeholder="spotlightPlaceholder"
+          autocomplete="off"
+        />
+        <span class="spotlight-count" id="spotlight-count">171 Figür</span>
+        <button type="button" class="spotlight-esc-btn" id="btn-close-spotlight" data-i18n-title="spotlightEscHint">ESC</button>
+      </div>
+
+      <div class="spotlight-filter-bar" id="spotlight-filter-pills"></div>
+
+      <div class="spotlight-results-grid" id="spotlight-results-grid"></div>
+    </div>
+  </div>
+
+  <!-- ==================== 5. MINIMAL GALLERY COLOPHON ==================== -->
+  <footer class="colophon-footer" id="colophon">
+    <div class="editorial-container">
+      <div class="colophon-grid" id="sources-section">
+        <div>
+          <span class="ed-label" data-i18n="colophonArtistLabel">SANATÇI & TASARIM</span>
+          <p class="colophon-title">Muhammet Enes Şahin</p>
+          <p class="colophon-sub" data-i18n="sourcesLead">
+            <em>Patronage in the Renaissance</em> — Rönesans İtalya’sında sanatsal üretim ve finansman ağları üzerine bilgi tasarımı çalışması.
+          </p>
+          <a href="patronage.pdf" target="_blank" rel="noopener" class="colophon-pdf-link" data-i18n="btnDownloadPdf">
+            Orijinal Yüksek Çözünürlüklü PDF’i Görüntüle ↗
+          </a>
+        </div>
+
+        <div>
+          <span class="ed-label" data-i18n="sourcesTitle">VERİ KAYNAKLARI</span>
+          <div class="sources-col-list" id="sources-list-container"></div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING NODE INSPECTOR DRAWER ==================== -->
+  <aside class="inspector-drawer" id="inspector-drawer" aria-hidden="true">
+    <div class="inspector-header">
+      <div class="inspector-type-badge" id="inspector-type-badge" data-i18n="inspectorDefaultType">SANATÇI</div>
+      <button type="button" class="inspector-close-btn" id="inspector-close-btn" data-i18n-aria="inspectorCloseLabel" data-i18n-title="inspectorCloseLabel" aria-label="Kapat">✕</button>
+    </div>
+
+    <div class="inspector-body">
+      <div class="inspector-hero">
+        <div class="inspector-medallion" id="inspector-medallion"></div>
+        <div class="inspector-titles">
+          <h3 class="inspector-name" id="inspector-name">Caravaggio</h3>
+          <div class="inspector-meta" id="inspector-meta">1571–1610 · Roma</div>
+        </div>
+      </div>
+
+      <div class="inspector-stats-row" id="inspector-stats-row"></div>
+      <p class="inspector-bio" id="inspector-bio"></p>
+
+      <div class="inspector-connections-block">
+        <h4 class="inspector-conn-title" id="inspector-conn-title" data-i18n="inspectorDefaultConnections">Bağlantılar</h4>
+        <div class="inspector-conn-pills" id="inspector-conn-pills"></div>
+      </div>
+    </div>
+
+    <div class="inspector-footer">
+      <button type="button" class="btn-focus-on-map" id="btn-inspector-focus" data-i18n="btnFocusInStudio">
+        Eserde Yakınlaştır
+      </button>
+    </div>
+  </aside>
+
+  <!-- ==================== LIVE DESIGN & CONTENT EDITOR PANEL ==================== -->
+  <aside class="design-editor-drawer" id="design-editor-drawer" aria-hidden="true">
+    <div class="editor-header">
+      <div class="editor-header-title">
+        <span class="editor-badge" data-i18n="edBadge">STÜDYO EDİTÖRÜ</span>
+        <h4 data-i18n="edTitle">Tasarım & İçerik Düzenleme</h4>
+      </div>
+      <button type="button" class="inspector-close-btn" id="btn-close-customizer" data-i18n-aria="inspectorCloseLabel" data-i18n-title="inspectorCloseLabel" aria-label="Kapat">✕</button>
+    </div>
+
+    <div class="editor-tabs" role="tablist">
+      <button type="button" class="editor-tab active" data-ed-tab="theme" data-i18n="edTabTheme">🎨 Tema</button>
+      <button type="button" class="editor-tab" data-ed-tab="map" data-i18n="edTabMap">🗺️ Harita</button>
+      <button type="button" class="editor-tab" data-ed-tab="layout" data-i18n="edTabLayout">📐 Düzen</button>
+      <button type="button" class="editor-tab" data-ed-tab="content" data-i18n="edTabContent">✏️ İçerik</button>
+    </div>
+
+    <div class="editor-body">
+      <!-- TAB 1: THEME -->
+      <div class="editor-tab-pane active" id="ed-pane-theme">
+        <div class="ed-section">
+          <span class="ed-section-title" data-i18n="edPresetsTitle">Hazır Temalar</span>
+          <div class="ed-preset-grid">
+            <button type="button" class="ed-preset-btn" data-theme-preset="ivory" data-i18n="edPresetIvory">🦢 Data-to-Art Galeri</button>
+            <button type="button" class="ed-preset-btn" data-theme-preset="parchment" data-i18n="edPresetParchment">📜 Klasik Parşömen</button>
+            <button type="button" class="ed-preset-btn" data-theme-preset="museum-dark" data-i18n="edPresetMuseumDark">🏛️ Koyu Müze</button>
+            <button type="button" class="ed-preset-btn" data-theme-preset="medici" data-i18n="edPresetMedici">👑 Floransa & Altın</button>
+          </div>
+        </div>
+
+        <div class="ed-section">
+          <span class="ed-section-title" data-i18n="edColorsTitle">Renkler</span>
+          <div class="ed-color-list">
+            <label class="ed-color-row"><span data-i18n="edColorBg">Sayfa Arka Planı</span><input type="color" id="ed-col-bg" value="#faf8f5" /></label>
+            <label class="ed-color-row"><span data-i18n="edColorCard">Kart Arka Planı</span><input type="color" id="ed-col-card" value="#ffffff" /></label>
+            <label class="ed-color-row"><span data-i18n="edColorInk">Ana Yazı Rengi</span><input type="color" id="ed-col-ink" value="#1c1c1a" /></label>
+            <label class="ed-color-row"><span data-i18n="edColorInk2">İkincil Yazı Rengi</span><input type="color" id="ed-col-ink2" value="#57564f" /></label>
+            <label class="ed-color-row"><span data-i18n="edColorArtist">Sanatçı Rengi (Mavi)</span><input type="color" id="ed-col-artist" value="#274690" /></label>
+            <label class="ed-color-row"><span data-i18n="edColorPatron">Hami Rengi (Zeytin)</span><input type="color" id="ed-col-patron" value="#53542c" /></label>
+            <label class="ed-color-row"><span data-i18n="edColorGold">Altın Vurgu Rengi</span><input type="color" id="ed-col-gold" value="#b88728" /></label>
+          </div>
+        </div>
+
+        <div class="ed-section">
+          <span class="ed-section-title" data-i18n="edTypographyTitle">Yazı Tipi & Boyut</span>
+          <label class="ed-field">
+            <span data-i18n="edFontDisplayLabel">Başlık Fontu</span>
+            <select id="ed-font-display">
+              <option value="'Source Sans 3', 'Source Sans Pro', sans-serif" data-i18n="edOptDefault">Source Sans Pro (Varsayılan)</option>
+              <option value="'Helvetica Neue', Helvetica, Arial, sans-serif">Helvetica Neue</option>
+              <option value="'Cormorant Garamond', Georgia, serif" data-i18n="edOptSerif">Cormorant Garamond (Serif)</option>
+              <option value="Georgia, serif" data-i18n="edOptGeorgia">Georgia Serif</option>
+            </select>
+          </label>
+          <label class="ed-field">
+            <span data-i18n="edFontSansLabel">Gövde Fontu</span>
+            <select id="ed-font-sans">
+              <option value="'Source Sans 3', 'Source Sans Pro', sans-serif" data-i18n="edOptDefault">Source Sans Pro (Varsayılan)</option>
+              <option value="'Helvetica Neue', Helvetica, Arial, sans-serif">Helvetica Neue</option>
+              <option value="-apple-system, BlinkMacSystemFont, sans-serif" data-i18n="edOptApple">Apple Sistem Fontu</option>
+              <option value="Georgia, serif" data-i18n="edOptGeorgia">Georgia</option>
+            </select>
+          </label>
+          <label class="ed-field">
+            <div class="ed-range-head"><span data-i18n="edTitleSizeLabel">Başlık Boyutu</span><strong id="ed-val-titlesize">3.4 rem</strong></div>
+            <input type="range" id="ed-rng-titlesize" min="2.0" max="5.0" step="0.1" value="3.4" />
+          </label>
+          <label class="ed-field">
+            <div class="ed-range-head"><span data-i18n="edRadiusLabel">Köşe Yuvarlaklığı</span><strong id="ed-val-radius">6 px</strong></div>
+            <input type="range" id="ed-rng-radius" min="0" max="24" step="2" value="6" />
+          </label>
+        </div>
+      </div>
+
+      <!-- TAB 2: MAP & ARROWS -->
+      <div class="editor-tab-pane" id="ed-pane-map">
+        <div class="ed-section">
+          <span class="ed-section-title" data-i18n="edArrowsTitle">Ok (Arrow) Görünümü</span>
+          <label class="ed-field">
+            <div class="ed-range-head"><span data-i18n="edArrowGlowLabel">Ok Parlama Kalınlığı</span><strong id="ed-val-arrowglow">0.62</strong></div>
+            <input type="range" id="ed-rng-arrowglow" min="0" max="1.8" step="0.05" value="0.62" />
+          </label>
+          <label class="ed-field">
+            <div class="ed-range-head"><span data-i18n="edArrowFlowLabel">Ok Akış Çizgisi</span><strong id="ed-val-arrowflow">0.24</strong></div>
+            <input type="range" id="ed-rng-arrowflow" min="0" max="0.8" step="0.02" value="0.24" />
+          </label>
+          <label class="ed-field">
+            <div class="ed-range-head"><span data-i18n="edArrowSpeedLabel">Animasyon Hızı</span><strong id="ed-val-arrowspeed">1.4s</strong></div>
+            <input type="range" id="ed-rng-arrowspeed" min="0.3" max="4.0" step="0.1" value="1.4" />
+          </label>
+          <label class="ed-check-row">
+            <input type="checkbox" id="ed-chk-allarrows" />
+            <span data-i18n="edAllArrowsLabel">Tüm 193 Oku Sürekli Aktif Göster</span>
+          </label>
+        </div>
+
+        <div class="ed-section">
+          <span class="ed-section-title" data-i18n="edRingsTitle">Etkileşim Halkaları & Taşıma</span>
+          <label class="ed-check-row">
+            <input type="checkbox" id="ed-chk-showrings" />
+            <span data-i18n="edShowRingsLabel">Düğüm Çerçeve Halkalarını Göster</span>
+          </label>
+          <label class="ed-field">
+            <div class="ed-range-head"><span data-i18n="edHotspotScaleLabel">Halka Boyutu Çarpanı</span><strong id="ed-val-hotspotscale">1.0x</strong></div>
+            <input type="range" id="ed-rng-hotspotscale" min="0.5" max="2.0" step="0.05" value="1.0" />
+          </label>
+          <label class="ed-check-row highlight-check">
+            <input type="checkbox" id="ed-chk-dragpins" />
+            <span data-i18n="edDragPinsLabel">📌 Düğümleri Fareyle Sürükleyip Taşı</span>
+          </label>
+        </div>
+
+        <div class="ed-section">
+          <span class="ed-section-title" data-i18n="edMapAdjustmentsTitle">Harita Görüntü Ayarları</span>
+          <label class="ed-field">
+            <div class="ed-range-head"><span data-i18n="edBrightnessLabel">Parlaklık</span><strong id="ed-val-bright">100%</strong></div>
+            <input type="range" id="ed-rng-bright" min="75" max="130" step="1" value="100" />
+          </label>
+          <label class="ed-field">
+            <div class="ed-range-head"><span data-i18n="edContrastLabel">Kontrast</span><strong id="ed-val-contrast">100%</strong></div>
+            <input type="range" id="ed-rng-contrast" min="80" max="140" step="1" value="100" />
+          </label>
+          <label class="ed-field">
+            <div class="ed-range-head"><span data-i18n="edSaturateLabel">Doygunluk</span><strong id="ed-val-saturate">100%</strong></div>
+            <input type="range" id="ed-rng-saturate" min="50" max="150" step="2" value="100" />
+          </label>
+        </div>
+      </div>
+
+      <!-- TAB 3: LAYOUT -->
+      <div class="editor-tab-pane" id="ed-pane-layout">
+        <div class="ed-section">
+          <span class="ed-section-title" data-i18n="edSectionVisTitle">Bölüm Görünürlüğü</span>
+          <label class="ed-check-row"><input type="checkbox" id="ed-vis-hero" checked /><span data-i18n="edVisHeroLabel">Üst Eser Başlığı & Sunuş</span></label>
+          <label class="ed-check-row"><input type="checkbox" id="ed-vis-sidebar" /><span data-i18n="edVisSidebarLabel">Sol İndeks Panelini Sabit Aç</span></label>
+          <label class="ed-check-row"><input type="checkbox" id="ed-vis-howto" checked /><span data-i18n="edVisHowtoLabel">Proje Hakkında & Nasıl Okunur Bölümü</span></label>
+          <label class="ed-check-row"><input type="checkbox" id="ed-vis-closeups" checked /><span data-i18n="edVisCloseupsLabel">Seçili Detaylar & Sıralama Bölümü</span></label>
+          <label class="ed-check-row"><input type="checkbox" id="ed-vis-sources" checked /><span data-i18n="edVisSourcesLabel">Alt Künye & Kaynakça Bölümü</span></label>
+        </div>
+
+        <div class="ed-section">
+          <span class="ed-section-title" data-i18n="edStageFrameTitle">Eser Çerçeve Boyutu</span>
+          <label class="ed-field">
+            <div class="ed-range-head"><span data-i18n="edMapHeightLabel">Harita Yüksekliği</span><strong id="ed-val-mapheight">82 vh</strong></div>
+            <input type="range" id="ed-rng-mapheight" min="60" max="96" step="2" value="82" />
+          </label>
+          <label class="ed-field">
+            <span data-i18n="edSidebarPosLabel">İndeks Paneli Konumu</span>
+            <select id="ed-sidebar-pos">
+              <option value="left" data-i18n="edSidebarLeft">Solda</option>
+              <option value="right" data-i18n="edSidebarRight">Sağda</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <!-- TAB 4: CONTENT -->
+      <div class="editor-tab-pane" id="ed-pane-content">
+        <div class="ed-section">
+          <span class="ed-section-title" data-i18n="edLiveEditTitle">Canlı Metin Düzenleme</span>
+          <label class="ed-check-row highlight-check">
+            <input type="checkbox" id="ed-chk-inlineedit" />
+            <span data-i18n="edLiveEditLabel">✍️ Sayfadaki Yazılara Tıklayarak Doğrudan Düzenle</span>
+          </label>
+        </div>
+
+        <div class="ed-section">
+          <span class="ed-section-title" data-i18n="edHeadingTextsTitle">Başlık Metinleri</span>
+          <label class="ed-field"><span data-i18n="edArtworkTitleLabel">Eser Başlığı</span><input type="text" id="ed-txt-title" value="Patronage in the Renaissance" /></label>
+          <label class="ed-field"><span data-i18n="edArtistAuthorLabel">Sanatçı / Yazar</span><input type="text" id="ed-txt-eyebrow" value="MUHAMMET ENES ŞAHİN" /></label>
+          <label class="ed-field"><span data-i18n="edCuratorialStmtLabel">Küratöryel Sunuş</span><textarea id="ed-txt-subtitle" rows="2"></textarea></label>
+        </div>
+
+        <div class="ed-section">
+          <span class="ed-section-title" data-i18n="edEditSelectedTitle">Seçili Sanatçı / Hami Düzenle</span>
+          <p class="ed-hint" id="ed-node-empty-hint" data-i18n="edNodeEmptyHint">Eserden bir portreye tıkladığınızda bilgilerini buradan düzenleyebilirsiniz.</p>
+          <div id="ed-node-form" hidden>
+            <label class="ed-field"><span data-i18n="edNodeShortNameLabel">Kısa Ad</span><input type="text" id="ed-node-name" /></label>
+            <label class="ed-field"><span data-i18n="edNodeFullNameLabel">Tam Ad</span><input type="text" id="ed-node-fullname" /></label>
+            <div class="ed-two-col">
+              <label class="ed-field"><span data-i18n="edNodeCityLabel">Şehir</span><input type="text" id="ed-node-city" /></label>
+              <label class="ed-field"><span data-i18n="edNodeEraLabel">Dönem</span><input type="text" id="ed-node-era" /></label>
+            </div>
+            <div class="ed-three-col">
+              <label class="ed-field"><span>X (%)</span><input type="number" id="ed-node-x" step="0.05" /></label>
+              <label class="ed-field"><span>Y (%)</span><input type="number" id="ed-node-y" step="0.05" /></label>
+              <label class="ed-field"><span>Çap (r%)</span><input type="number" id="ed-node-r" step="0.05" /></label>
+            </div>
+            <label class="ed-field"><span data-i18n="edNodeBioLabel">Açıklama (TR)</span><textarea id="ed-node-biotr" rows="3"></textarea></label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="editor-footer">
+      <button type="button" class="ed-btn-save" id="btn-ed-export-json" data-i18n="btnExportData">💾 Veriyi İndir (data.js)</button>
+      <button type="button" class="ed-btn-reset" id="btn-ed-reset" data-i18n="btnResetEditor">Sıfırla</button>
+    </div>
+  </aside>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
